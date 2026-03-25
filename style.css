@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #222;
+    font-family: Arial;
+}
+
+.calculator {
+    width: 300px;
+    background: #333;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#display {
+    height: 60px;
+    background: black;
+    color: white;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button {
+    width: 25%;
+    height: 60px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.zero {
+    width: 50%;
+}
